@@ -1,0 +1,226 @@
+@media screen and (max-width:360px){
+	.logo{
+	width:15%;
+	padding-top:20px;}
+	
+	#h1{
+	font-size:1rem;
+	width:50%;}
+	
+	header{
+	height:140px;
+	clear:both;
+	max-width:95%;}
+	
+	.index-nav nav ul{
+	font-size:0.5em;
+	width:95%;}
+	
+	.banner{
+	
+	background-size: 400px 400px;
+	height:550px;}
+	
+	button{ 
+	margin-top:80px;
+	float:center;}
+	
+	.banner-text{
+		width:80%;
+		top:20%;
+		margin-top:1.2em;}
+		
+	.banner-text h3{
+	width:30%;
+	top:10%;
+	font-size:1em;}
+	
+	.aboutcompany h3{
+	margin-left:0px;
+	line-height:1em;}
+	
+	.pic img{
+	width:50%;
+	padding-top:250px;
+	padding-left:90px;}
+	
+	.column3 img{
+		width:100px;
+		height:100px;
+		margin-left:130px;
+		margin-right:110px;}
+		
+	.column3 h3,.column3 p{
+	padding-left:20px;
+	padding-right:20px;}
+	
+	.ourstory,.ourmission{
+	margin:0px;}
+	
+	footer {
+	font-size:0.8em;}
+	
+	.form{
+	margin:14px;
+	width:75%;
+	padding:30px;}
+	
+	#form-button{
+	width:50%;
+	border:2px solid white;
+	margin-left:60px;
+	margin-right:50px;
+	font-size:0.8em;
+	}
+	
+	#banner-image {
+	height:200px;}
+
+	#banner-image h1 {
+	font-size:2em;}	
+	
+	aside {
+	padding:2px;}
+	
+	article {
+	line-height:1.5em;
+	padding: 5px 3px ;
+	margin:5px; 
+	margin-bottom:10px; }
+	
+	header {
+	width:100%;}
+	
+	.job-article {
+	font-size:0.7em;}
+	font-size:0.7em;}
+	
+	.job-article h2 {
+	font-size:1.2em;
+	padding:5px;}
+	
+	.job-article h3 {
+	font-size:1em;}
+	
+	.asidehead {
+	font-size:0.7em; }
+	
+	.jobsnav {
+	padding: 5px 15px; 
+	font-size:0.7em;}
+	
+	.jobnav h3 {
+	font-size:1em;}
+	
+	.asidecontenthead {
+	margin:5px;
+	font-size:0.7em;  }
+	
+	.asidecontent {
+	font-size:0.5em;
+	line-height:1.5em;
+	padding: 1.5em;
+	margin:0.5em;}
+	
+	.refcode {
+		width:50%;
+		font-size:0.6em;}
+		
+	.applybox {
+		padding:2px 10px; }
+		
+	.jobsection1 ol ul, .jobsection2 ol ul, .jobsection3 ol ul { 
+	display:inline;} 
+	
+	.jobs-footer {
+		font-size:0.8em;}
+	
+	.about-nav li{
+	width:30%;
+	font-size:0.7em;
+	display:inline-block;
+	text-align: center;}
+	
+	
+	.aboutuspic h2 {
+	font-size:3em;
+	padding-top:180px; }
+	
+	.aboutuspic p{
+	padding-top:100px;}
+	
+	.figure{
+	float:left;
+	width:30%;
+	clear:left;
+	margin-right:550px;}
+	
+	.dl{
+		width:34%;
+		float:left;
+		display:block;
+		font-size:0.8em;
+		margin-right:50px;}
+	
+	.grpprofile{
+	width:35%;
+	float:left;
+	margin-left:0;}
+	
+	.grpprofile h2{
+	line-height:1em;}
+	
+	#grpprofile-p {
+	font-size:1.3em;}
+	
+	.wanfei,.Andrew {
+	padding:10px;
+	float:left;
+	font-size:1em;}
+	
+	.yenthung  {
+	padding:0;
+	margin-left:0;}
+	
+	.yenthung h3, .yenthung p {
+	font-size:1em;
+	}
+	
+	
+	.img{
+	width:200px;
+	height:200px;}
+	
+	.Andrew img {
+	width:200px;
+	height:200px;}
+	
+	fieldset{
+	margin:0px;}
+	
+	.title{
+		position:absolute;
+		top:65%;
+		left:40%;
+		transform:translate(-50%,-50%);
+		color:transparent;
+		background-image:linear-gradient(#fff,#fff);
+		background-repeat:no-repeat;
+		background-clip:text;
+		background-position:-1000px 0;
+		animation:backcolor 5s linear 1 alternate;
+		
+		}
+
+	.title h1 { font-size: 4em; }
+	.title h2 { font-size: 2em; 
+			animation:backcolor 5s linear 1 alternate;}
+			
+	header{
+		height:140px;
+		clear:both;
+		max-width:95%;}
+	
+	
+
+}
