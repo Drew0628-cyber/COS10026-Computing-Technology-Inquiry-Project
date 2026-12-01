@@ -1,0 +1,723 @@
+/*
+file name: style.css
+author: Chai Yen Thung, Chai Wan Fei, Andrew Cheah Kim Teik
+created:15-4-2024
+last modified: 25-4-2024
+description: style of all html pages.
+*/
+
+body{
+	background-color:#DDDDDD;
+	margin:auto;
+	height:100%;
+	width:100%;
+}
+/*Change background and font color on user's selection */
+::selection{
+	background:#9AA1BA; 
+	color:#DDDDDD;}
+	
+/*Header for all html*/
+header{
+	padding: 10px;
+	text-align:left;
+	background: #29416F;
+	display:block;
+	height:120px;
+	width:auto;}
+/* text "Steve IT Company" beside logo*/
+#h1{
+	margin-left:10px; 
+	color: white;
+    font-size: 1.8em;
+    font-family:"Sofia", sans-serif;
+    font-style: italic;
+	float:left;
+	width:30%;}
+/*Our Company Logo on the header*/
+.logo{
+	padding-left:10px;
+	padding-top: 10px;
+	border:none;
+	float:left;
+	display:block;
+	width:6%;
+	height:auto;}
+	
+/* Menu on header which link to all html*/
+.index-nav nav{
+	background-color:#29416F;
+	margin:0px;
+	font-family:"Amiko";
+	Font-weight:bold;}
+	
+.index-nav  nav ul{
+	float:right;
+	list-style:none;
+	font-size:0.9rem;}
+	
+.index-nav  nav li {
+	float:left;}
+
+.index-nav nav ul li a{
+	text-decoration: none;
+	color: white;
+	padding:15px;
+	display:block;}
+	
+/* Perform changes when our pointer move to the menu*/
+.index-nav  nav ul li a:hover{
+	background-color:#DDDDDD;
+	color: black;
+	border-radius: 5px;}
+	
+/* Footer for all html*/
+footer {
+	background:#29416F;
+	font-size:1.15em;
+	text-decoration: none;
+   width: 100%;
+   color: white;
+   text-align: right; 
+   padding:2px;}
+  
+footer a, footer a:active footer a:visited { 
+	color:white;}
+
+	
+   
+/***********************************************Homepage.html*****************************************************************/
+/* Background image*/
+.banner{
+	background-image:url(../styles/images/Company2.0.png);
+	height:550px;
+	max-width:100%;
+	margin-top:50px;
+	background-position: center;
+	background-size:cover;
+	background-repeat:no-repeat;}
+	
+/* Text on the image*/
+.banner-text{
+	font-family:"Amiko";
+	color: #26374D;
+	font-size: 2rem;
+	font-weight: bold;
+	position:absolute;
+	float:left;
+	top: 30%;
+	left: 30px;
+	width: 50%;
+	padding: 20px;
+	text-align: left;}
+	
+/* Button "Know More" */
+button {
+	font-family:"Amiko";
+	border: none;
+	padding:8px 0px;
+	display: inline-block;
+	background-color:#ddd;
+	margin:0px;
+	text-align:center;
+	border-radius:5px;
+}
+button a{
+	padding: 10px 25px;
+	text-decoration: none;
+	transition: background-color 0.3s,color 0.3s; 
+	color:white;
+	background-color:#26374D;
+	border-radius:12px;
+}
+/*Perform Changes when pointer move to this button*/
+button a:hover{
+	background-color:#29416F;
+	color:white;
+	border-radius:12px;
+	font-size:150%;}
+
+/*Content on Hompage.html*/
+.content-text{
+	font-family: "Trirong", serif;
+	color: black;
+	margin:0px;
+	display:table;
+	clear:both;
+}
+/* About Steve IT Company*/
+.aboutcompany{
+	background-color:white; 
+	padding-top:50px; 
+	padding-bottom:50px;
+	text-align:center;
+}
+	
+.aboutcompany h3{
+	font-weight:bold; 
+	font-size:2.5em;
+	font-family:"Amiko";}
+	
+.aboutcompany p{ 
+	margin:auto;
+	width:50%; }
+/*Second colum which include our story, our mission and a picture of our logo*/
+.ourstory{
+	float:left;
+	width:25%; 
+	padding:30px;
+	text-align:center;
+	height:550px;}
+	
+.ourmission{
+	float:left; 
+	padding:30px 30px 30px 20px; 
+	text-align:center; 
+	width:25%; 
+	margin-left:100px;
+	margin-top:30px;}
+	
+.ourstory h3,.ourmission h3{ 
+	text-shadow: 3px 3px 3px #ababab;
+	font-size:1.5em; 
+	font-family:"Angkor"; 
+	color:#26374D;}
+	
+.ourstory p,.ourmission p{ 
+	padding-top:80px;}
+
+.pic img{
+	float:left;
+	width:25%;
+	padding-left:100px;
+	padding-top:80px;}
+
+/* text and picture on the last column in homepage*/
+.column3{
+	float:left;
+	width:100%;
+	margin:0%;
+	background-color:#ffffff;
+	padding-top:50px;
+	font-size:1.1em;	}
+.column3 img{
+	float:left;
+	margin:20px;}
+.column3 h3{
+	font-family:"angkor";
+	color:#26374D;
+	font-size:1.5em;}
+	
+	
+
+/*********************************************Jobs.html**************************************************************/
+/* A picture for job vacancies*/
+#banner-image {
+		height:400px; 
+		width:100%;
+		position:relative; 
+		background-image: url(../styles/images/career.png);
+		background-repeat:no-repeat;	
+		background-position: center; background-size:cover; 
+		border: 5px solid white;
+		box-sizing:border-box; /*allows us to include the padding and border in an element's total width and height.*/
+		margin-top:0;}
+
+/* Text "Job Vacancies" in the middle*/
+#banner-image h1 {
+	font-variant: normal;
+	font-family: "Trirong", serif;
+	position:absolute; 
+	top:40%; left:50%;
+	transform:translate(-50%,-50%);
+	font-size:5em; 
+	text-shadow:2px 2px white;
+	color:#13363E;
+	text-align:center;}
+	
+/* Side bar on right*/
+aside {	
+	width:25%; 
+	float:right; 
+	position:relative;
+	border: 2px solid #5E5E5E;
+	padding:10px;
+	margin:10px;}
+	
+/* design for the whole article on left side */
+.job-article {
+	font-size:1.2em; 
+	line-height:1.7em; 
+	font-family: "Trirong", serif;
+	padding: 10px 5px ;
+	margin:10px; 
+	box-sizing:border-box;
+	margin-bottom:50px; 
+	width:70%;}
+	
+/* section for 3 job*/
+.jobsection1, .jobsection2, .jobsection3 {
+	background: blanchedalmond; 
+	padding:10px; margin:2px;
+	box-sizing:border-box; 
+	border-style:ridge; 	
+	border-width:3px 10px 10px 3px;}
+	
+/*the title of the side bar*/
+.asidehead{
+	margin:10px;
+	font-family: "Trirong", serif;
+	text-align:center; 
+	font-size:1.5em; 
+	font-weight:bold; }
+	
+/* Navigation to the job*/	
+.jobsnav {
+	background-color:#A8CBF2;
+	text-align:left; 
+	padding: 5px 20px; 
+	border-style:outset; 
+	font-family:"Amiko";
+	color:#1C1C1C; 
+	font-size:1.1em;
+	border-radius:5px;}
+	
+.jobsnav :active, .jobsnav :visited {
+	color:#1C1C1C;}
+
+.jobsnav a {
+	text-decoration: none;}
+
+.jobsnav h3 {
+	background-color:#9EB2C0; 
+	border-radius:3px;
+	font-size:1.2em; 
+	text-align:center;
+	font-family:"Amiko"; 
+	font-weight:bold; 
+	color:black;
+	padding: 0em 1em;}
+	
+hr {
+	border-color:#fff; 
+	border-width:2px;}
+	
+/* Design for the sidebar title*/
+.asidecontenthead {
+	margin:10px;
+	text-align:center;
+	font-size:1.5em;
+	font-weight:bold; }
+	
+/* Design for the sidebar content*/
+.asidecontent {
+	background-color:#ACC6E5; 
+	border-style:outset; 
+	font-size:1em; 
+	font-weight:bold; 
+	font-family:"Amiko"; 
+	color:#182734;
+	text-align:left; 
+	line-height:2em;
+	 border-radius:5px;
+	padding: 2em;}
+	
+/* Desgin for the Job's Name in each section*/
+.job-article h2{
+	border-style:inset; 
+	border-color:darkgray; 
+	padding:8px 15px 10px 10px; 
+	font-size:2em; } 
+	
+/* change font size of h3*/
+h3 {
+	font-size:1.5em;}
+	
+/* white box for refrence code*/	
+.refcode { 
+	font-weight:bold;
+	border: 1px solid #fff;
+	border-radius:5px; 
+	background-color:#fff; 
+	width:30%;}
+	
+/* Apply button which link to apply.html*/
+.applybox {
+	padding:10px 15px;
+	border-radius:3px;
+	color:#1C1C1C;
+	background:#88A5D2;
+	font-weight:bold;
+	font-size: 1em;}
+	
+.applybox:active{
+	background:#29416F;
+	color:white;}
+/* Footer for jobs.html*/
+.jobs-footer{
+	font-size:1em; 
+	text-align:center;}
+	
+/**************************************************Form.html********************************************************/
+/* desgin for the whole form*/
+.form{ 
+		border:none;
+		padding:50px;
+		background-color:#FAF5D2;
+		text-align: left;
+		margin:auto;
+		width:50%;
+		margin-top:50px;
+		margin-bottom:50px;
+		font-family:"Trirong", serif;
+		font-size:1.25em;}
+		
+/* design for the type area*/
+input[type=text],select,input[type=email],textarea,input[type=date],input[type=password]{
+	border:none;
+	width:90%;
+	padding:10px 15px;
+	margin-bottom:10px;
+	box-shadow: 5px 5px rgba(0,0,0,0.4)}
+	
+/* Title of the form*/
+#form-title{
+	text-align: center;
+	margin-bottom:30px;
+	font-weight:bold;}
+	
+/* The two button on the bottom of form*/
+#form-button{
+	padding:10px 15px;
+	border:none;
+	color:black;
+	background:#88A5D2;
+	width:49%;
+	font-weight:bold;
+	font-size: 1em;
+	font-family:"Trirong", serif;}
+	
+/* Color and background change if user press on the button*/	
+#form-button:active{
+	background:#29416F;
+	color:black;}
+	
+	
+/***************************************************About.html************************************************************/
+/* Apply to body of About.html*/
+.main{
+	display:table;
+	font-family: "Trirong", serif;}
+	
+/* Navigation bar for about.html*/
+.about-nav {
+  list-style-type: none;
+  margin:0px;
+  width: auto;
+  background-color:#f1f1f1;
+  height:auto;
+  align-items:center;
+  font-size:0.9em;}
+  
+  
+.about-nav li ,.about-nav a {
+  display:inline-block;
+  color: #000;
+  padding: 7px 14px;
+  text-decoration: none;
+  font-size:1.15em;}
+  
+.about-nav li:hover, .about-nav a:hover{
+	background:#29416F;
+	color:white;
+	border-radius:5px;}
+	
+/*Background Picture of About Us*/
+.aboutuspic{
+		background-image:url(../styles/images/Company-about.png);
+		height:400px;
+		max-width:100%;
+		background-position: center;
+		background-size:cover;
+		background-repeat:no-repeat;
+		margin-bottom:70px;
+		padding:0px;}
+		
+/*Text "ABOUT US" in the middle of the picture*/
+.aboutuspic h2 { 
+	color:#383838;
+	text-shadow: 3px 3px white;
+	font-size:5em;
+	text-align:center; 
+	padding-top:200px; 
+	font-weight:bold;
+	width:100%;
+	margin: 0;	}
+	
+/*Details of our group*/
+.dl {
+    width:60%;
+	margin-bottom:50px;
+	float:right;
+	font-size:1.1em;
+	margin-top:80px;
+	margin-bottom:80px;
+	background-color:white;
+	padding-left:50px;
+	padding:20px;}
+	
+/*Display dt and dd in one line*/
+dt, dd {
+    display:inline-block;
+	float:left;
+	width:80%;}
+dt {
+    text-align:right;
+    font-weight:bold;
+    clear:left;
+    float:left;
+	width:25%;}
+dd {
+    width:60%;
+    clear:right;}
+	
+/*Group Photo */
+.figure{
+	border-style:ridge; 
+	float:right; 
+	width:30%;
+	background-color:white; 
+	margin-top:30px; 
+	text-align:center;}
+	
+.figure img{
+	width:100%;
+	height:auto;}
+	
+/* Table size*/
+.table{
+	width:70%;}
+
+/* Title of the table*/
+.table caption{ 
+	font-size:2em;
+	float:center;
+	font-weight:bold;}
+	
+table,th,td {
+	border: 1px solid black;
+	border-collapse: collapse;
+	margin-left:auto;
+	margin-right:auto;
+	width:100%;
+	background:#ffffe0;}
+	
+th,td {
+	padding: 10px;}
+th{ 
+	font-weight:bold;}
+#restday{text-align:center;}
+
+/* Title and paragraoh of Group Profile*/
+.grpprofile h2{ 
+	text-align: center; 
+	font-size:2em; 
+	Font-family:"Amiko"; 
+	font-weight:bold;}
+	
+#grpprofile-p {
+	text-align:center;
+	font-size:1.5em;}
+	
+.grpprofile h4{
+	font-size:1.5em;}
+
+/* Round our personal image*/
+.img{border-radius:50%;}
+
+/* Perform our profile in a single line*/
+.wanfei,.Andrew,.yenthung{
+	float:left;
+	text-align:center; 
+	padding:50px; 
+	height:auto;
+	margin:5px;}
+.wanfei,.Andrew,.yenthung p{ 
+	font-size:1.3em;}
+	
+/* Resize andrew's picture*/
+.Andrew img{
+	width:406px;
+	height:406px;}
+
+.title{
+		position:absolute;
+		top:75%;
+		left:50%;
+		transform:translate(-50%,-50%);
+		color:transparent;
+		background-image:linear-gradient(#fff,#fff);
+		background-repeat:no-repeat;
+		background-clip:text;
+		background-position:-1400px 0;
+		animation:backcolor 5s linear 1 alternate;}
+
+.title h1 { font-size: 6em; }
+.title h2 { font-size: 3em; animation:backcolor 5s linear 1 alternate;}
+		
+@keyframes backcolor{
+	0%{background-position:-1400px 0;}
+	
+	50%{background-position:0 0;} 
+	
+	100%{background-position:1400 0;}
+}	
+
+
+/*****************************************************Enhancement.html***************************************************************************/
+/* Title of Enhancement*/
+.enhance h1{
+	margin:10px;
+	text-align:center;
+	font-size:2em;
+	font-family:"Trirong" , sans-serif;}
+/* design of the box*/
+#enh-fieldset{
+	background-color:#FAF5d2;
+	border-style:double;
+	border-width:3px;
+	border-color: black;
+	margin:1em;
+	padding:30px;}
+/*design of the title with blue box*/
+#enh-legend{
+	background-color:#29416F;
+	color:white;
+	padding:5px 10px;
+	border-color: #CAC8F9;
+	border-radius:8px;
+	border-style: solid;
+	border-width:2px;
+	font-size:1.8em;
+	padding:15px;}
+
+span{
+	font-weight:bold;
+	color:red;}
+
+.enhancetext{
+	color:#465152;
+	line-height:1.5em;
+	font-size:1.5em;}
+
+
+/*****************************************************login.html***************************************************************************/
+.registration_form{
+	max-width: 600px; 
+	margin: 0 auto; 
+	padding: 50px;
+	box-shadow: rgba(100,100,111,0.2)0px 7px 29px 0px;
+	background-color:#FAF5D2;
+	margin-top: 60px; 
+	margin-bottom: 60px;
+}
+
+.r_body{
+	padding: 50 px;
+	height:100%;
+	font-family:"Trirong", serif;
+}
+
+.form-group{
+	margin-bottom:30px; 
+	padding-left:60px;
+}
+
+.textbox{
+	padding-left: 10px;
+	padding-right: 10px;
+	padding:10px;
+	width: 80%;
+}
+
+#form-button{
+	background-color:#6495ED;
+	color:white;
+	padding-left: 10px;
+	padding-right: 10px;
+	padding:10px;
+	width:20%;
+	border-style:none;
+}
+.error{
+	background-color: #FE4D4D; 
+	padding: 10px;
+	width: 90%;
+	margin-bottom: 20px; 
+	padding-bottom: 20px;
+margin-left: 10px; 	
+color:white;
+}
+
+
+.success{
+	background-color: #3DED97; 
+	padding: 10px;
+	width: 90%;
+	margin-bottom: 20px; 
+	padding-bottom: 20px;
+margin-left: 10px; 	
+color:white;
+}
+
+
+
+ .list {
+            padding: 20px;
+        }
+ .list table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+      .list  table, table th, table td {
+            border: 1px solid #ddd;
+        }
+     .list   table th, table td {
+            padding: 8px;
+            text-align: center;
+        }
+	.list	button {
+			border: 1px solid #ddd;
+			padding: 8px;
+            text-align: center;
+			width: 20%;
+            border-collapse: collapse;
+			margin: 20px 0;
+		
+			}
+	.list	form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+    /*form label, form input, form select, form button {
+       margin: 5px 0;
+		width: 100%;
+    */
+    .logout {
+        display: block;
+        text-align: center;
+        margin: 20px auto;
+        width: 20%;
+        padding: 10px;
+        border: 1px solid #ddd;
+        text-decoration: none;
+        color: black;
+        background-color: #f8f9fa;
+    }		
+
+.active {
+	background-color:#
+}
