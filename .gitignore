@@ -1,0 +1,6 @@
+# Database credentials
+settings.php
+
+# Environment variables
+.env
+.env.local
